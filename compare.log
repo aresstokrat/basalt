@@ -1,0 +1,6 @@
+parsed: before=93 after=95 functions
+DIFF (line count): ??$rows@$00$0EA@@?A0x0b8d5c7a@cpu@kernels@basalt@@YAXPEBEHHPEBQEBMPEBQEAMHH@Z  before=349 after=346
+ONLY-AFTER:  ??0<lambda_2>@?BG@???$rows@$00$0EA@@?A0x0b8d5c7a@cpu@kernels@basalt@@YAXPEBEHHPEBQEBMPEBQEAMHH@Z@QEAA@AEAY03$$CBT__m128i@@AEAY107T__m256@@AEAY00T6@@Z
+ONLY-AFTER:  ??R<lambda_2>@?BG@???$rows@$00$0EA@@?A0x0b8d5c7a@cpu@kernels@basalt@@YAXPEBEHHPEBQEBMPEBQEAMHH@Z@QEBA@H@Z
+
+functions identical: 92   differing: 1   only-before: 0   only-after: 2

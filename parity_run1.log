@@ -1,0 +1,7 @@
+sweep 768x4096: 80 cases (NT 1-8 x densities {0.02,0.05,0.18,0.50,1.00} x ranges [0,768) [64,704))
+sweep 64x32: 8 cases (NT 1-8, density 0.18, range [0,64))
+sweep 192x96: 8 cases (NT 1-8, density 0.18, range [0,192))
+sweep 1024x2048: 8 cases (NT 1-8, density 0.18, range [0,1024))
+NaN case: before nans=768 after nans=768 bit_diff=0 ok
+E8M0 subnormal case: bit_diff=0 wrong=0 ok
+parity summary: cases=104 bit_mismatches=0 comparisons=299520 max_abs=4.5210e-04 max_rel=2.1335e-02 -> PASS
